@@ -1,0 +1,530 @@
+[
+  {
+    "strategy": "baseline",
+    "model_size": "70B",
+    "aggregate": {
+      "mean_accuracy": 0.8857,
+      "mean_depth": 0.6667,
+      "mean_completeness": 1.0,
+      "mean_keyword_recall": 0.9055,
+      "mean_composite": 0.8625,
+      "std_composite": 0.0266,
+      "mean_latency_ms": 976.89,
+      "n_evaluations": 300
+    },
+    "total_cost": 0.06,
+    "avg_calls": 1.0,
+    "scenario_scores": {
+      "NET-001": {
+        "accuracy": 0.8976,
+        "reasoning_depth": 0.6667,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 1201.88,
+        "composite_score": 0.8808
+      },
+      "NET-002": {
+        "accuracy": 0.8685,
+        "reasoning_depth": 0.6667,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 1093.03,
+        "composite_score": 0.8706
+      },
+      "NET-003": {
+        "accuracy": 0.8698,
+        "reasoning_depth": 0.6667,
+        "completeness": 1.0,
+        "keyword_recall": 0.6,
+        "latency_ms": 850.08,
+        "composite_score": 0.8111
+      },
+      "NET-004": {
+        "accuracy": 0.9276,
+        "reasoning_depth": 0.6667,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 913.57,
+        "composite_score": 0.8913
+      },
+      "NET-005": {
+        "accuracy": 0.8788,
+        "reasoning_depth": 0.6667,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 845.41,
+        "composite_score": 0.8742
+      },
+      "NET-006": {
+        "accuracy": 0.8718,
+        "reasoning_depth": 0.6667,
+        "completeness": 1.0,
+        "keyword_recall": 0.8333,
+        "latency_ms": 957.35,
+        "composite_score": 0.8468
+      }
+    }
+  },
+  {
+    "strategy": "baseline",
+    "model_size": "3B",
+    "aggregate": {
+      "mean_accuracy": 0.2475,
+      "mean_depth": 0.3333,
+      "mean_completeness": 0.63,
+      "mean_keyword_recall": 0.6167,
+      "mean_composite": 0.42,
+      "std_composite": 0.1921,
+      "mean_latency_ms": 135.28,
+      "n_evaluations": 300
+    },
+    "total_cost": 0.003,
+    "avg_calls": 1.0,
+    "scenario_scores": {
+      "NET-001": {
+        "accuracy": 0.1258,
+        "reasoning_depth": 0.3333,
+        "completeness": 0.2857,
+        "keyword_recall": 0.4,
+        "latency_ms": 195.04,
+        "composite_score": 0.2588
+      },
+      "NET-002": {
+        "accuracy": 0.19,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 0.6667,
+        "latency_ms": 112.59,
+        "composite_score": 0.4998
+      },
+      "NET-003": {
+        "accuracy": 0.0478,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 0.8,
+        "latency_ms": 58.71,
+        "composite_score": 0.4701
+      },
+      "NET-004": {
+        "accuracy": 0.8527,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 117.3,
+        "composite_score": 0.7818
+      },
+      "NET-005": {
+        "accuracy": 0.0779,
+        "reasoning_depth": 0.3333,
+        "completeness": 0.1818,
+        "keyword_recall": 0.5,
+        "latency_ms": 130.38,
+        "composite_score": 0.2311
+      },
+      "NET-006": {
+        "accuracy": 0.1908,
+        "reasoning_depth": 0.3333,
+        "completeness": 0.3125,
+        "keyword_recall": 0.3333,
+        "latency_ms": 197.69,
+        "composite_score": 0.2783
+      }
+    }
+  },
+  {
+    "strategy": "best-of-n",
+    "model_size": "3B",
+    "aggregate": {
+      "mean_accuracy": 0.6293,
+      "mean_depth": 0.3333,
+      "mean_completeness": 0.5176,
+      "mean_keyword_recall": 0.7444,
+      "mean_composite": 0.5447,
+      "std_composite": 0.1524,
+      "mean_latency_ms": 134.75,
+      "n_evaluations": 300
+    },
+    "total_cost": 0.024,
+    "avg_calls": 8.0,
+    "scenario_scores": {
+      "NET-001": {
+        "accuracy": 0.8011,
+        "reasoning_depth": 0.3333,
+        "completeness": 0.5,
+        "keyword_recall": 0.8,
+        "latency_ms": 158.48,
+        "composite_score": 0.6087
+      },
+      "NET-002": {
+        "accuracy": 0.19,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 0.6667,
+        "latency_ms": 112.59,
+        "composite_score": 0.4998
+      },
+      "NET-003": {
+        "accuracy": 0.8841,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 78.82,
+        "composite_score": 0.7928
+      },
+      "NET-004": {
+        "accuracy": 0.8599,
+        "reasoning_depth": 0.3333,
+        "completeness": 0.1111,
+        "keyword_recall": 1.0,
+        "latency_ms": 119.47,
+        "composite_score": 0.5621
+      },
+      "NET-005": {
+        "accuracy": 0.8499,
+        "reasoning_depth": 0.3333,
+        "completeness": 0.1818,
+        "keyword_recall": 0.6667,
+        "latency_ms": 141.43,
+        "composite_score": 0.5263
+      },
+      "NET-006": {
+        "accuracy": 0.1908,
+        "reasoning_depth": 0.3333,
+        "completeness": 0.3125,
+        "keyword_recall": 0.3333,
+        "latency_ms": 197.69,
+        "composite_score": 0.2783
+      }
+    }
+  },
+  {
+    "strategy": "majority-vote",
+    "model_size": "3B",
+    "aggregate": {
+      "mean_accuracy": 0.5383,
+      "mean_depth": 0.3333,
+      "mean_completeness": 0.4642,
+      "mean_keyword_recall": 0.6167,
+      "mean_composite": 0.4803,
+      "std_composite": 0.2426,
+      "mean_latency_ms": 134.39,
+      "n_evaluations": 300
+    },
+    "total_cost": 0.024,
+    "avg_calls": 8.0,
+    "scenario_scores": {
+      "NET-001": {
+        "accuracy": 0.1919,
+        "reasoning_depth": 0.3333,
+        "completeness": 0.2143,
+        "keyword_recall": 0.2,
+        "latency_ms": 92.58,
+        "composite_score": 0.2341
+      },
+      "NET-002": {
+        "accuracy": 0.2,
+        "reasoning_depth": 0.3333,
+        "completeness": 0.0769,
+        "keyword_recall": 0.5,
+        "latency_ms": 195.16,
+        "composite_score": 0.2476
+      },
+      "NET-003": {
+        "accuracy": 0.9041,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 78.82,
+        "composite_score": 0.7998
+      },
+      "NET-004": {
+        "accuracy": 0.8684,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 100.65,
+        "composite_score": 0.7873
+      },
+      "NET-005": {
+        "accuracy": 0.8649,
+        "reasoning_depth": 0.3333,
+        "completeness": 0.1818,
+        "keyword_recall": 0.6667,
+        "latency_ms": 141.43,
+        "composite_score": 0.5315
+      },
+      "NET-006": {
+        "accuracy": 0.2008,
+        "reasoning_depth": 0.3333,
+        "completeness": 0.3125,
+        "keyword_recall": 0.3333,
+        "latency_ms": 197.69,
+        "composite_score": 0.2818
+      }
+    }
+  },
+  {
+    "strategy": "self-refine",
+    "model_size": "3B",
+    "aggregate": {
+      "mean_accuracy": 0.8676,
+      "mean_depth": 0.5,
+      "mean_completeness": 1.0,
+      "mean_keyword_recall": 0.9333,
+      "mean_composite": 0.8187,
+      "std_composite": 0.0721,
+      "mean_latency_ms": 131.88,
+      "n_evaluations": 300
+    },
+    "total_cost": 0.015,
+    "avg_calls": 5.0,
+    "scenario_scores": {
+      "NET-001": {
+        "accuracy": 0.8094,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 139.66,
+        "composite_score": 0.7666
+      },
+      "NET-002": {
+        "accuracy": 0.8976,
+        "reasoning_depth": 0.6667,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 110.56,
+        "composite_score": 0.8808
+      },
+      "NET-003": {
+        "accuracy": 0.8327,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 0.6,
+        "latency_ms": 141.28,
+        "composite_score": 0.7148
+      },
+      "NET-004": {
+        "accuracy": 0.9817,
+        "reasoning_depth": 0.6667,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 141.32,
+        "composite_score": 0.9103
+      },
+      "NET-005": {
+        "accuracy": 0.8716,
+        "reasoning_depth": 0.6667,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 65.14,
+        "composite_score": 0.8717
+      },
+      "NET-006": {
+        "accuracy": 0.8124,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 193.34,
+        "composite_score": 0.7677
+      }
+    }
+  },
+  {
+    "strategy": "chain-of-thought",
+    "model_size": "3B",
+    "aggregate": {
+      "mean_accuracy": 0.5075,
+      "mean_depth": 0.3333,
+      "mean_completeness": 0.7887,
+      "mean_keyword_recall": 0.7611,
+      "mean_composite": 0.5723,
+      "std_composite": 0.1576,
+      "mean_latency_ms": 162.35,
+      "n_evaluations": 300
+    },
+    "total_cost": 0.003,
+    "avg_calls": 1.0,
+    "scenario_scores": {
+      "NET-001": {
+        "accuracy": 0.1858,
+        "reasoning_depth": 0.3333,
+        "completeness": 0.3571,
+        "keyword_recall": 0.6,
+        "latency_ms": 234.05,
+        "composite_score": 0.3277
+      },
+      "NET-002": {
+        "accuracy": 0.85,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 0.6667,
+        "latency_ms": 135.11,
+        "composite_score": 0.7308
+      },
+      "NET-003": {
+        "accuracy": 0.1078,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 0.8,
+        "latency_ms": 70.46,
+        "composite_score": 0.4911
+      },
+      "NET-004": {
+        "accuracy": 0.9127,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 140.76,
+        "composite_score": 0.8028
+      },
+      "NET-005": {
+        "accuracy": 0.1379,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 0.8333,
+        "latency_ms": 156.46,
+        "composite_score": 0.5066
+      },
+      "NET-006": {
+        "accuracy": 0.8508,
+        "reasoning_depth": 0.3333,
+        "completeness": 0.375,
+        "keyword_recall": 0.6667,
+        "latency_ms": 237.23,
+        "composite_score": 0.5749
+      }
+    }
+  },
+  {
+    "strategy": "tree-of-thought",
+    "model_size": "3B",
+    "aggregate": {
+      "mean_accuracy": 0.8985,
+      "mean_depth": 0.5,
+      "mean_completeness": 0.8125,
+      "mean_keyword_recall": 0.8278,
+      "mean_composite": 0.7668,
+      "std_composite": 0.1199,
+      "mean_latency_ms": 136.56,
+      "n_evaluations": 300
+    },
+    "total_cost": 0.018,
+    "avg_calls": 6.0,
+    "scenario_scores": {
+      "NET-001": {
+        "accuracy": 0.8068,
+        "reasoning_depth": 0.6667,
+        "completeness": 0.5,
+        "keyword_recall": 0.8,
+        "latency_ms": 202.91,
+        "composite_score": 0.694
+      },
+      "NET-002": {
+        "accuracy": 0.83,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 0.6667,
+        "latency_ms": 112.59,
+        "composite_score": 0.7238
+      },
+      "NET-003": {
+        "accuracy": 0.9241,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 78.82,
+        "composite_score": 0.8068
+      },
+      "NET-004": {
+        "accuracy": 0.9992,
+        "reasoning_depth": 0.6667,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 110.46,
+        "composite_score": 0.9164
+      },
+      "NET-005": {
+        "accuracy": 1.0,
+        "reasoning_depth": 0.6667,
+        "completeness": 1.0,
+        "keyword_recall": 0.8333,
+        "latency_ms": 116.87,
+        "composite_score": 0.8917
+      },
+      "NET-006": {
+        "accuracy": 0.8308,
+        "reasoning_depth": 0.3333,
+        "completeness": 0.375,
+        "keyword_recall": 0.6667,
+        "latency_ms": 197.69,
+        "composite_score": 0.5679
+      }
+    }
+  },
+  {
+    "strategy": "composite",
+    "model_size": "3B",
+    "aggregate": {
+      "mean_accuracy": 0.9231,
+      "mean_depth": 0.4444,
+      "mean_completeness": 0.9286,
+      "mean_keyword_recall": 0.8333,
+      "mean_composite": 0.7913,
+      "std_composite": 0.0549,
+      "mean_latency_ms": 145.38,
+      "n_evaluations": 300
+    },
+    "total_cost": 0.021,
+    "avg_calls": 7.0,
+    "scenario_scores": {
+      "NET-001": {
+        "accuracy": 0.9071,
+        "reasoning_depth": 0.6667,
+        "completeness": 0.5714,
+        "keyword_recall": 1.0,
+        "latency_ms": 236.75,
+        "composite_score": 0.777
+      },
+      "NET-002": {
+        "accuracy": 0.8802,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 0.5,
+        "latency_ms": 115.79,
+        "composite_score": 0.7164
+      },
+      "NET-003": {
+        "accuracy": 0.9441,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 78.82,
+        "composite_score": 0.8138
+      },
+      "NET-004": {
+        "accuracy": 0.9324,
+        "reasoning_depth": 0.6667,
+        "completeness": 1.0,
+        "keyword_recall": 1.0,
+        "latency_ms": 133.95,
+        "composite_score": 0.893
+      },
+      "NET-005": {
+        "accuracy": 0.9591,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 0.8333,
+        "latency_ms": 174.03,
+        "composite_score": 0.794
+      },
+      "NET-006": {
+        "accuracy": 0.9154,
+        "reasoning_depth": 0.3333,
+        "completeness": 1.0,
+        "keyword_recall": 0.6667,
+        "latency_ms": 132.91,
+        "composite_score": 0.7537
+      }
+    }
+  }
+]
